@@ -1,0 +1,302 @@
+
+/* GENERAL */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #F7F8FA;
+    font-family: Arial, sans-serif;
+    color: #222222;
+}
+
+/* HEADER */
+.header {
+    background-color: #001F5B;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+}
+
+.header img {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.header h1 {
+    font-size: 35px;
+    margin-bottom: 5px;
+}
+
+.header span {
+    color: #F5C542;
+}
+
+.header p {
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+/* NAVIGATION */
+.navigation {
+    background-color: white;
+    text-align: center;
+    padding: 18px;
+    border-bottom: 1px solid #DDDDDD;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navigation a {
+    color: #001F5B;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.navigation a:hover {
+    color: #D6A900;
+}
+
+/* HOME */
+.home {
+    background-color: #001F5B;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.small-title {
+    color: #F5C542;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.home h2 {
+    font-size: 45px;
+    margin: 15px;
+}
+
+.home p {
+    line-height: 1.7;
+}
+
+.button {
+    display: inline-block;
+    background-color: white;
+    color: #001F5B;
+    text-decoration: none;
+    padding: 13px 22px;
+    margin: 15px 5px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.gold-button {
+    background-color: #F5C542;
+}
+
+.button:hover {
+    background-color: #DDDDDD;
+}
+
+/* INTRODUCTION */
+.intro {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.intro h2 {
+    color: #001F5B;
+}
+
+/* PRODUCTS */
+.products {
+    padding: 40px 30px;
+}
+
+.products h2 {
+    color: #001F5B;
+}
+
+.description {
+    color: #777777;
+    margin-bottom: 25px;
+}
+
+.alternate {
+    background-color: #EEF1F7;
+}
+
+/* PRODUCT ROW */
+.scroll-area {
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 20px;
+}
+
+/* PRODUCT CARDS */
+.product-card {
+    display: inline-block;
+    vertical-align: top;
+    white-space: normal;
+    background-color: white;
+    width: 220px;
+    padding: 12px;
+    margin-right: 15px;
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
+}
+
+.product-card img {
+    width: 220px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.product-card h3 {
+    font-size: 16px;
+}
+
+.product-card p {
+    font-size: 13px;
+    color: #777777;
+}
+
+.price {
+    color: #001F5B;
+    font-size: 20px !important;
+}
+
+.seller {
+    border-top: 1px solid #EEEEEE;
+    padding-top: 10px;
+}
+
+.buy-button {
+    display: block;
+    background-color: #001F5B;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.buy-button:hover {
+    background-color: #D6A900;
+    color: #001F5B;
+}
+
+/* SELL */
+.sell {
+    background-color: #EEF1F7;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.sell h2 {
+    color: #001F5B;
+}
+
+.form-box {
+    background-color: white;
+    width: 320px;
+    padding: 25px;
+    margin: 25px auto;
+    text-align: left;
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
+}
+
+.form-box label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 7px;
+    border: 1px solid #CCCCCC;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.form-box textarea {
+    height: 90px;
+}
+
+.form-box input[type="submit"] {
+    background-color: #001F5B;
+    color: white;
+    font-weight: bold;
+}
+
+.form-box input[type="submit"]:hover {
+    background-color: #D6A900;
+    color: #001F5B;
+}
+
+.demo-note {
+    text-align: center;
+    color: #999999;
+    font-size: 11px;
+    margin-top: 20px;
+}
+
+/* HOW IT WORKS */
+.how {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.how h2 {
+    color: #001F5B;
+}
+
+.step {
+    display: inline-block;
+    vertical-align: top;
+    background-color: #EEF1F7;
+    width: 200px;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+.step h3 {
+    color: #001F5B;
+}
+
+/* CONTACT */
+.contact {
+    background-color: #001F5B;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.contact a {
+    color: #F5C542;
+    text-decoration: none;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #001638;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+}
